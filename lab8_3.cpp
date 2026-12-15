@@ -2,7 +2,21 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+	char check;
+    if(x>=66 && x<=90)
+    {
+        check=x-1;
+    }
+    else
+    {
+        check='0';
+    }
+    
+    if(x=='A')
+    {
+        check=x+25;
+    }
+    return check;
 }
 
 int main(){
